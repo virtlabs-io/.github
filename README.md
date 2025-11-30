@@ -117,7 +117,7 @@ To support enterprise and industrial clients, we also provide:
 ## 📫 Contact
 
 Want to work with us?  
-Email: **contact@virtlabs.com** (or your preferred address)
+Email: **contact@virtlabs.io**
 
 We look forward to helping your company succeed with reliable, high-performance data solutions.
 
