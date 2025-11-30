@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="white_logo_black_background.png" alt="Virtlabs Logo" width="260"/>
+  <img src="white_logo_black_background.png" alt="Virtlabs Logo"/>
 </p>
 
 <h1 align="center">Virtlabs Tecnologia</h1>
